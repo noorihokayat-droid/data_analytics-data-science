@@ -5,6 +5,7 @@
 # - It is unordered (items do not have a fixed position).
 # - A set is mutable (we can add or remove items).
 # - It can store different types of data.
+# can not be sliced or indexed.
 
 #examples:
 # fruits = {"Apple", "Mango", "Banana", "Orange"}

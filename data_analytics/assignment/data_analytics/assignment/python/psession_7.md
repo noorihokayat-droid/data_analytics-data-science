@@ -11,3 +11,4 @@
 # Task - 3 : <p>Finish with an approval decision using and, or and not: 'Approve' when credit_score >= 700 and emi_ratio <= 0.4, 'Manual review' when credit_score >= 650 and (emi_ratio <= 0.5 or has_collateral), else 'Reject', plus 'Documents pending' when documents_verified is False. Test (credit_score, emi_ratio, has_collateral, documents_verified) = (720, 0.35, False, True), (680, 0.45, False, True), (690, 0.55, True, False), (640, 0.3, True, True). Run Restart & Run All and submit.</p>
 
 ![alt text](image-16.png)
+

@@ -1,0 +1,44 @@
+{
+  "data": {
+    "args": {},
+    "headers": {
+      "Accept": "*/*",
+      "Accept-Encoding": "gzip, deflate, zstd",
+      "Content-Length": "33",
+      "Content-Type": "application/x-www-form-urlencoded",
+      "Host": "httpbin.org",
+      "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "POST",
+    "origin": "2409:40c1:3006:60ce:18e2:b267:51b9:b45a",
+    "url": "https://httpbin.org/post",
+    "data": "",
+    "files": {},
+    "form": {
+      "course": "data_science",
+      "student": "Noori"
+    },
+    "json": null
+  },
+  "json": {
+    "args": {},
+    "headers": {
+      "Accept": "*/*",
+      "Accept-Encoding": "gzip, deflate, zstd",
+      "Content-Length": "46",
+      "Content-Type": "application/json",
+      "Host": "httpbin.org",
+      "User-Agent": "python-requests/2.34.2"
+    },
+    "method": "POST",
+    "origin": "2409:40c1:3006:60ce:18e2:b267:51b9:b45a",
+    "url": "https://httpbin.org/post",
+    "data": "{\"student\": \"Noori\", \"course\": \"data_science\"}",
+    "files": {},
+    "form": {},
+    "json": {
+      "course": "data_science",
+      "student": "Noori"
+    }
+  }
+}

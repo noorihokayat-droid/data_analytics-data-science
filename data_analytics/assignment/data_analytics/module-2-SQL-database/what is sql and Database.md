@@ -173,7 +173,7 @@ phone bigint
 
 ```
 alter table tablename add columnname datatype(size)
-```
+or
 alter table employee add country varchar(255);
 or
 alter table employee add state varchar(255);
@@ -185,3 +185,417 @@ or
 alter table employee add unique(`mobile`);
 
 ```
+
+
+
+## drop :
+
+  - drop is used to drop any database & table structure.
+  - drop is delete structures of database & tables.
+  - after drop we never rollback structure & data.
+
+  **syntax**
+
+  ```
+  drop database databasename
+  or 
+  drop database db_app;
+
+  drop table tablename
+  or 
+  drop table employee
+  or
+  drop table users
+
+  ```
+
+## truncate :
+
+  1. truncate is used to delete or remove all data from tables.
+  2. truncate is used to empty all data from tables.
+  3. after  truncate we never rollback data.
+
+  **syntax**
+
+  ```
+  truncate
+  or
+  truncate table employee
+  ```
+
+
+
+
+## rename :
+
+1. rename is used to change any table name.
+
+**syntax**
+
+```
+rename 
+```
+
+
+
+## revised 
+**create a table tbl_reviews with following column name**
+
+```
+tbl_reviews
+
+rid 
+name 
+email
+phone
+raiting
+comment
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## DML : Data manipulation  Language
+
+1. DML is used manipulate data in tables.
+2. DML is used to insert | delete | update data in tables.
+3. DML used for manipulation of data.
+
+**query used in DML**
+
+1. insert
+2. delete
+3. update
+
+
+## HOW to insert data in tables 
+
+**syntax**
+
+```
+insert into tablename(columnname)values('value')
+or
+insert into tbl_employee(name,image,password,gender,hobby,address,mobile,country,state)VALUES('kumar','kumar.jpg','k564588','male','read,playing','rajkot','1234567890','india','gujrat');
+or
+insert into tbl_employee(name,image,password,gender,hobby,address,mobile,country,state)VALUES('deep','kumar.jpg','k564588','male','read,playing','rajkot','1234567890','india','gujrat'),('lokesh','kumar.jpg','k564588','male','read,playing','rajkot','5234567890','india','gujrat'),('priyanka','kumar.jpg','k564588','male','read,playing','rajkot','1534567890','india','gujrat');
+```
+# How can we delete data
+
+1. All data delete from tables
+
+  ```
+  delete from tablename
+  or
+  delete from tbl_employee;
+  ```
+2. delete one rows from table
+
+  
+  ```
+  delete from tablename where 
+  or
+  delete from tbl_employee;
+  ```
+
+
+
+## DQL :
+
+  1. data query language
+  2. DQL is used to select data or fetch data
+
+  ## DQL QUERY :
+
+  1. select
+
+    **fetch data or select data**
+
+    - select all data from 
+
+
+# alias of column name 
+
+  1. alias is a nick name of columns.
+   ```
+
+   ```
+
+
+## SQL function :
+
+  1. SQL provides its inbulit function
+  2. SQL function are 
+
+    - aggrigate function 
+      -sum()
+      -avg()
+      -count()
+      -max()
+      -min()
+    -scalar function
+      -first()
+      -last()
+      -lcase()
+      -ucase()
+      -now()
+      -datetime()
+      -timestamp()
+
+  # sql function query....
+
+    1. 
+
+
+**scaler**
+
+  1. select first(empid)from tbl_employee;
+  2. select last(empid)from tbl_employee;
+  3. select lcase(name)from tbl_employee;
+  4. select ucase(name)from tbl_employee;
+  5. select now(added_date_time) from tbl_employee;
+  6. select datetime(added_date_time) from tbl_employee;
+  7. select timestamp(added_date_time) from tbl_employee;
+
+
+# subquery :
+
+  1. subquery is used query within another query i.e called subquery.
+
+
+
+
+
+
+# SQL Key constraints :
+
+1. SQL key constraints are set a limit on tables.
+2. SQL key constraints are 3 types in SQL 
+
+  - primary key 
+  - unique key
+  - foreign key 
+
+## PRIMARY KEY :-
+
+1. A PRIMARY KEY provides unique data.
+2. A PRIMARY KEY always should be auto_increment with primary key.
+3. A PRIMARY KEY only provides one time in a tables.
+4. A PRIMARY KEY never return null value.
+
+```
+  |  id(PK)  |   name   |  age  |  address  |
+  |----------|----------|-------|-----------|
+  |   1      |    abc   |  27   |   rjt     |
+  |   2      |   xyz    |  22   |   surt    |
+
+
+```
+
+```
+
+  create table tbl_department(
+
+    depid int auto_increment primary key,
+    depname varchar(255)
+  );
+```
+
+
+## unique key :- 
+
+1. A UNIQUE KEY provides unique data ON TABLES.
+2. A UNIQUE KEY anever return a dublicate data.
+3. A UNIQUE KEY provides more than one columns in a tables
+4. A UNIQUE KEY return one time a null value
+
+**tbl_users**
+
+```
+  |  id(PK)  |   name   |  age  |  address  |  phone(uk) |
+  |----------|----------|-------|-----------|------------|
+  |   1      |    abc   |  27   |   rjt     | 9125469871 | 
+  |   2      |    xyz   |  22   |   surt    | 9214569875 |
+
+
+```
+  create table tbl_userd(
+    uid int AUTO_INCREMENT PRIMARY key ,
+    name varchar(255),
+    age int,
+    phone bigint );
+
+    alter TABLE tbl_userd add unique(`phone`);
+
+
+## foregin key :- 
+
+**tbl_faculty**
+
+  create TABLE tbl_faculty (
+    fid int AUTO_INCREMENT primary key,
+    facultyname varchar(255) );
+
+
+## index
+
+**single index**
+
+
+**view**
+```
+  create view tbl_emp_view as select empid,name,mobile from tbl_employee where empid in(1,3,4);
+```
+
+## csv(comma seperated value) file import :-
+
+
+## excel(.)
+
+## case when :
+
+- check a multiple case using case when
+- check a multiple case using case when and also check logic based things there used case when.
+
+```
+select name,salary , case when salary>=100000 then "higher earner" when  salary>=25500 then "medium earner" else "lower earner" end as salary_earner_list from tbl_salesman;
+```
+## round | now function in sql :-
+
+1. round :
+
+- round is used to round a soeci
+
+
+
+# windows function :-
+
+  - windows func. are used to apply calculation & add unique rows in a tables there we use windows func.
+  - windows func. are used to add or set a rows related to the current row without grouping the result into a single row.
+
+**types of windows function**
+
+1. row_number()
+2. rank()
+3. dense_rank()
+4. ntile()
+5. lag()
+6. lead()
+7. first_value()
+8. last_value()
+9. sum() over()
+10. avg() over()
+11. count() over()
+12. max() over()
+13. min over()
+
+**examples of window function** :-
+
+1. row_number() :- assign a unique number to each row 
+
+
+
+
+
+## Home work
+
+**students based database**
+
+1. create a database named "school"
+```
+Create database school;
+```
+  
+2. create a table named "students" with the following columns: id (primary key), name, age, grade, and country_id (foreign key referencing the country table).
+3. insert at least 5 records into the students table.
+4. create a table named "country" with the following columns: country_id (primary key) and country_name.
+5. insert at least 3 records into the country table.
+6. write a query to select all students along with their country names.
+7. write a query to find the average age of students in each grade.
+8. write a query to find the total number of students in each country.
+9. write a query to find the student with the highest grade.
+10. write a query to update the grade of a student with a specific id.
+11. write a query to delete a student with a specific id.
+
+
+**add to cart based database**
+
+1. create a database named "ecommerce_app"
+
+2. create a table named "products" with the following columns: 
+
+product_id (primary key), product_name, price, and stock.
+
+3. insert at least 5 records into the products table.
+
+4. create a table named "customers" with the following columns: 
+
+customer_id (primary key), customer_name, email, and country_id (foreign key referencing the country table).
+
+5. insert at least 3 records into the customers table.   
+
+6. create a table named "orders" with the following columns:
+
+ order_id (primary key), customer_id (foreign key referencing the customers table), product_id (foreign key referencing the products table), quantity, and order_date.
+
+7. insert at least 5 records into the orders table.   
+
+8. write a query to select all orders along with customer names and product names.
+
+9. write a query to find the total revenue generated from all orders.
+
+10. write a query to find the most popular product based on the quantity ordered.
+
+11. write a query to update the stock of a product after an order is placed.
+
+12. write a query to delete an order with a specific order_id.
+
+**all solutions of ecommerce_app database**
+
+
+
+**task based questions**
+
+**faculty based database**
+
+1. create a database named "university"
+
+2. create a table named "faculty" with the following columns: faculty_id (primary key), faculty_name, department, and country_id (foreign key referencing the country table) and 
+provides email as unique key in faculty tables.
+
+3. insert at least 5 records into the faculty table.
+
+4. create a table named "courses" with the following columns: course_id (primary key), course_name, and faculty_id (foreign key referencing the faculty table).
+
+5. insert at least 3 records into the courses table.  
+
+6. create a table named "students" with the following columns: student_id (primary key), student_name, age, and country_id (foreign key referencing the country table).
+
+7. insert at least 5 records into the students table.
+
+8. create a table named "enrollments" with the following columns: enrollment_id (primary key), student_id (foreign key referencing the students table), course_id (foreign key referencing the courses table), and enrollment_date.
+9. insert at least 5 records into the enrollments table.
+
+10. write a query to select all enrollments along with student names and course names.
+
+11. write a query to find the total number of students enrolled in each course.
+
+12. write a query to find the faculty member teaching the most courses.
+
+13. write a query to update the department of a faculty member with a specific faculty_id.
+
+14. write a query to delete a student with a specific student_id.
+
+**Note: after creating database and tables you will insert some data in that tables then you will apply all the queries on that data to understand better**
+
+**solutions of students tables** 

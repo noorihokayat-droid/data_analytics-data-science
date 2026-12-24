@@ -1,0 +1,27 @@
+[
+  {
+    "call": "API Key Header",
+    "status": 200,
+    "result": "Header authentication tested"
+  },
+  {
+    "call": "API Key Query",
+    "status": 200,
+    "result": "Query authentication tested"
+  },
+  {
+    "call": "Bearer Token",
+    "status": 200,
+    "result": "Bearer authentication tested"
+  },
+  {
+    "call": "Basic Auth",
+    "status": 200,
+    "result": "Basic authentication tested"
+  },
+  {
+    "call": "No Bearer Token",
+    "status": 401,
+    "result": "Unauthorized"
+  }
+]

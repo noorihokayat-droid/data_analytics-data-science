@@ -1,0 +1,26 @@
+[
+  {
+    "city": "Gandhinagar",
+    "best_day": {
+      "date": "2026-12-24",
+      "rain_mm": 0.0,
+      "temp_max_c": 27.8
+    }
+  },
+  {
+    "city": "Anand",
+    "best_day": {
+      "date": "2026-12-24",
+      "rain_mm": 0.0,
+      "temp_max_c": 27.9
+    }
+  },
+  {
+    "city": "Mehsana",
+    "best_day": {
+      "date": "2026-12-24",
+      "rain_mm": 0.0,
+      "temp_max_c": 26.9
+    }
+  }
+]

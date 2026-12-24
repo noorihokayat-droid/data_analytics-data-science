@@ -1,0 +1,53 @@
+[
+  {
+    "method": "GET",
+    "url": "https://api.bikes-example.in/v1/bikes?city=Surat&max_price=60000",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  },
+  {
+    "method": "GET",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  },
+  {
+    "method": "POST",
+    "url": "https://api.bikes-example.in/v1/bikes",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": {
+      "brand": "Honda",
+      "model": "Activa",
+      "price": 45000
+    }
+  },
+  {
+    "method": "PUT",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": {
+      "price": 42000
+    }
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.bikes-example.in/v1/bikes/101",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer <token>"
+    },
+    "body": null
+  }
+]
